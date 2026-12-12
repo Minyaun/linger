@@ -2124,14 +2124,12 @@ a[href][aria-disabled="true"],
     width: 22px;
     height: 22px;
     margin-inline: 8px;
-    opacity: 0.4;
-    transition: opacity var(--app-micro-duration) ease;
   }
   :root[data-desktop-shell]
     .primary-navigation-items
     .room-rail-link:is(:hover, :focus-visible)
     > svg {
-    opacity: 0.7;
+    color: hsl(var(--town-foreground));
   }
   :root[data-desktop-shell]
     .primary-navigation-items
