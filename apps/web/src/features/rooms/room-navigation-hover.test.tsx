@@ -53,6 +53,29 @@ describe("collapsed navigation hover targets", () => {
   );
 });
 
+describe("desktop rail icon contrast", () => {
+  it("keeps rail icons inheriting state colors without opacity overrides", () => {
+    const rules = styleRules(stylesheet.sheet!.cssRules);
+    const icon = rules.find(
+      (rule) =>
+        rule.selectorText.replace(/\s+/g, " ") ===
+        ":root[data-desktop-shell] .primary-navigation-items .room-rail-link > svg",
+    );
+
+    expect(icon?.style.getPropertyValue("opacity")).toBe("");
+    expect(icon?.style.getPropertyValue("color")).toBe("");
+    expect(
+      rules.some((rule) =>
+        rule.selectorText
+          .replace(/\s+/g, " ")
+          .includes(
+            ":root[data-desktop-shell] .primary-navigation-items .room-rail-link:is(:hover, :focus-visible) > svg",
+          ),
+      ),
+    ).toBe(false);
+  });
+});
+
 function styleRules(rules: CSSRuleList): CSSStyleRule[] {
   return Array.from(rules).flatMap((rule) => {
     if (rule instanceof CSSStyleRule) return [rule];
