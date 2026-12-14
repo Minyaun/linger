@@ -2125,18 +2125,6 @@ a[href][aria-disabled="true"],
     height: 22px;
     margin-inline: 8px;
   }
-  :root[data-desktop-shell]
-    .primary-navigation-items
-    .room-rail-link:is(:hover, :focus-visible)
-    > svg {
-    color: hsl(var(--town-foreground));
-  }
-  :root[data-desktop-shell]
-    .primary-navigation-items
-    .room-rail-link[aria-current="page"]
-    > svg {
-    opacity: 1;
-  }
   :root[data-desktop-shell] .room-secondary-navigation-list .workspace-nav-row {
     gap: 6px;
     border-radius: 12px;
