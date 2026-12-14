@@ -1,0 +1,326 @@
+[
+  {
+    "theme": "light",
+    "state": "rest",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(26, 26, 22)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(26, 26, 22)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 16.36
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "state": "hover",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(26, 26, 22)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(26, 26, 22)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 16.36
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": true,
+        "focus": false,
+        "linkColor": "rgb(255, 255, 255)",
+        "background": "rgb(26, 26, 22)",
+        "iconColor": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 17.45
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "state": "focus",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(26, 26, 22)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(26, 26, 22)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 16.36
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": false,
+        "focus": true,
+        "linkColor": "rgb(255, 255, 255)",
+        "background": "rgb(26, 26, 22)",
+        "iconColor": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 17.45
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(115, 114, 102)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(115, 114, 102)",
+        "opacity": "1",
+        "railBackground": "rgb(247, 248, 244)",
+        "contrast": 4.55
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "state": "rest",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(240, 240, 240)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(240, 240, 240)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 17.37
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "state": "hover",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(240, 240, 240)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(240, 240, 240)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 17.37
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": true,
+        "focus": false,
+        "linkColor": "rgb(13, 13, 13)",
+        "background": "rgb(240, 240, 240)",
+        "iconColor": "rgb(13, 13, 13)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 17.05
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "state": "focus",
+    "icons": [
+      {
+        "label": "Messages",
+        "selected": "page",
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(240, 240, 240)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(240, 240, 240)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 17.37
+      },
+      {
+        "label": "Library",
+        "selected": null,
+        "hover": false,
+        "focus": true,
+        "linkColor": "rgb(13, 13, 13)",
+        "background": "rgb(240, 240, 240)",
+        "iconColor": "rgb(13, 13, 13)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 17.05
+      },
+      {
+        "label": "Wiki",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      },
+      {
+        "label": "Connectors",
+        "selected": null,
+        "hover": false,
+        "focus": false,
+        "linkColor": "rgb(170, 170, 177)",
+        "background": "rgba(0, 0, 0, 0)",
+        "iconColor": "rgb(170, 170, 177)",
+        "opacity": "1",
+        "railBackground": "rgb(10, 10, 11)",
+        "contrast": 8.57
+      }
+    ]
+  }
+]
